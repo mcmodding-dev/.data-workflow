@@ -1,8 +1,8 @@
 {
-    "lastupdated": "20261125055817",
-    "commit_date": "20261124235307",
+    "lastupdated": "20261202190111",
+    "commit_date": "20261202030647",
     "version": "26.3.x",
-    "last_commit": "[84d0790633e43646f2710751a1a73db8fab30671] [26.3] Allow datamaps to provide client defaults (#3747)",
+    "last_commit": "[4dfee609dfebecf1200c29d5ef34674714955fb4] Re-add *_DIG abilities (#3746)",
     "data": {
         "net.neoforged.neoforge.client.event": [
             {

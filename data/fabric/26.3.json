@@ -1,8 +1,8 @@
 {
-    "lastupdated": "20261124072809",
-    "commit_date": "20261123132549",
+    "lastupdated": "20261202190017",
+    "commit_date": "20261201133543",
     "version": "26.3",
-    "last_commit": "[495da79f62942fa2630b576ce2075536d37b8223] Install Maven SFTP host key",
+    "last_commit": "[a9359457ed0a827f372133b07d9be75e4f7a68a6] Bump version",
     "data": {
         "fabric-advancement-api-v1": [
             {
@@ -35,6 +35,63 @@
                 "function": "void onAdvancementsLoaded(ResourceManager resourceManager, Registry<Advancement> advancementRegistry, HolderLookup.Provider registries);",
                 "url": "https://github.com/FabricMC/fabric/blob/26.3/fabric-advancement-api-v1/src/main/java/net/fabricmc/fabric/api/advancement/v1/AdvancementEvents.java#L93",
                 "description": "This event can be used for post-processing after all advancements have been loaded, replaced, and modified",
+                "side": null,
+                "deprecated": false
+            }
+        ],
+        "fabric-api-base": [
+            {
+                "file": "EventDelegatingTest.java",
+                "package": "net.fabricmc.fabric.test.base",
+                "interface": "Returning",
+                "variable": "RETURNING",
+                "function": "first.register(deny);",
+                "url": "https://github.com/FabricMC/fabric/blob/26.3/fabric-api-base/src/test/java/net/fabricmc/fabric/test/base/EventDelegatingTest.java#L41",
+                "description": "",
+                "side": null,
+                "deprecated": false
+            },
+            {
+                "file": "EventOrderingTest.java",
+                "package": "net.fabricmc.fabric.test.base",
+                "interface": "Callback",
+                "variable": "CALLBACK",
+                "function": "for (Callback c : listeners) c.run(out);",
+                "url": "https://github.com/FabricMC/fabric/blob/26.3/fabric-api-base/src/test/java/net/fabricmc/fabric/test/base/EventOrderingTest.java#L37",
+                "description": "",
+                "side": null,
+                "deprecated": false
+            },
+            {
+                "file": "EventUnrolledModesTest.java",
+                "package": "net.fabricmc.fabric.test.base",
+                "interface": "ChainNoParameter",
+                "variable": "CHAIN_NO_PARAMETER",
+                "function": "Res result = randomRes(i, rng, PASS);",
+                "url": "https://github.com/FabricMC/fabric/blob/26.3/fabric-api-base/src/test/java/net/fabricmc/fabric/test/base/EventUnrolledModesTest.java#L86",
+                "description": "",
+                "side": null,
+                "deprecated": false
+            },
+            {
+                "file": "EventUnrolledModesTest.java",
+                "package": "net.fabricmc.fabric.test.base",
+                "interface": "RaceCb",
+                "variable": "RACE_CB",
+                "function": "boolean run(List<String> log);",
+                "url": "https://github.com/FabricMC/fabric/blob/26.3/fabric-api-base/src/test/java/net/fabricmc/fabric/test/base/EventUnrolledModesTest.java#L609",
+                "description": "",
+                "side": null,
+                "deprecated": false
+            },
+            {
+                "file": "EventUnrolledModesTest.java",
+                "package": "net.fabricmc.fabric.test.base",
+                "interface": "ManyParams",
+                "variable": "MANY_PARAMS",
+                "function": "void run(List<String> log, long a, long b, long c, long d, long e, long f, long g, long h, long i, long j, long k, long l, long m, long n, long o, long p);",
+                "url": "https://github.com/FabricMC/fabric/blob/26.3/fabric-api-base/src/test/java/net/fabricmc/fabric/test/base/EventUnrolledModesTest.java#L649",
+                "description": "",
                 "side": null,
                 "deprecated": false
             }
