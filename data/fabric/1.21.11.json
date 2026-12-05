@@ -1,8 +1,8 @@
 {
-    "lastupdated": "20260729012636",
-    "commit_date": "20260728082728",
+    "lastupdated": "20261205050148",
+    "commit_date": "20261204142747",
     "version": "1.21.11",
-    "last_commit": "[28e4019ae9dc6713d6797da19f60386debb25460] Bump version",
+    "last_commit": "[7d3ad790782b604c532020ffcba7334e4177289f] Bump version",
     "data": {
         "fabric-loot-api-v2": [
             {

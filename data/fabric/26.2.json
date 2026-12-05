@@ -1,8 +1,8 @@
 {
-    "lastupdated": "20260919020528",
-    "commit_date": "20260918172112",
+    "lastupdated": "20261205050153",
+    "commit_date": "20261204151729",
     "version": "26.2",
-    "last_commit": "[6a8ed6bc5a15a01cd6979998fc950f32a67010dc] Bump version",
+    "last_commit": "[3b7d80de0d62160ae9f28cfeb7292b29d71df504] Dont fail the build due to Gradle deprecations",
     "data": {
         "fabric-advancement-api-v1": [
             {
@@ -1276,6 +1276,105 @@
                 "function": "void onReceiveGameMessageCanceled(Component message, boolean overlay);",
                 "url": "https://github.com/FabricMC/fabric/blob/26.2/fabric-message-api-v1/src/client/java/net/fabricmc/fabric/api/client/message/v1/ClientReceiveMessageEvents.java#L143",
                 "description": "An event triggered when receiving a game message is canceled with ALLOW_GAME. Overlay is whether the message would have been displayed in the action bar",
+                "side": "client",
+                "deprecated": false
+            },
+            {
+                "file": "ClientReceiveMessageEvents.java",
+                "package": "net.fabricmc.fabric.api.client.message.v1",
+                "interface": "AllowTitle",
+                "variable": "ALLOW_TITLE",
+                "function": "boolean allowReceiveTitle(Component title);",
+                "url": "https://github.com/FabricMC/fabric/blob/26.2/fabric-message-api-v1/src/client/java/net/fabricmc/fabric/api/client/message/v1/ClientReceiveMessageEvents.java#L156",
+                "description": "An event triggered when the client receives a title from the server, before the HUD is updated. Mods can use this to block the title. All listeners are called. If any listener returns false, TITLE_CANCELED is triggered instead of MODIFY_TITLE and TITLE",
+                "side": "client",
+                "deprecated": false
+            },
+            {
+                "file": "ClientReceiveMessageEvents.java",
+                "package": "net.fabricmc.fabric.api.client.message.v1",
+                "interface": "ModifyTitle",
+                "variable": "MODIFY_TITLE",
+                "function": "Component modifyReceivedTitle(Component title);",
+                "url": "https://github.com/FabricMC/fabric/blob/26.2/fabric-message-api-v1/src/client/java/net/fabricmc/fabric/api/client/message/v1/ClientReceiveMessageEvents.java#L172",
+                "description": "An event triggered to modify a title received from the server, before the HUD is updated. Is not called when the title is blocked. Each listener receives the title returned by the previous listener. Use TITLE if not modifying the title",
+                "side": "client",
+                "deprecated": false
+            },
+            {
+                "file": "ClientReceiveMessageEvents.java",
+                "package": "net.fabricmc.fabric.api.client.message.v1",
+                "interface": "Title",
+                "variable": "TITLE",
+                "function": "void onReceiveTitle(Component title);",
+                "url": "https://github.com/FabricMC/fabric/blob/26.2/fabric-message-api-v1/src/client/java/net/fabricmc/fabric/api/client/message/v1/ClientReceiveMessageEvents.java#L186",
+                "description": "An event triggered when the client receives a title from the server, before the HUD is updated. Receives the result of MODIFY_TITLE and is not called when the title is blocked. Mods can use this to listen to the title",
+                "side": "client",
+                "deprecated": false
+            },
+            {
+                "file": "ClientReceiveMessageEvents.java",
+                "package": "net.fabricmc.fabric.api.client.message.v1",
+                "interface": "TitleCanceled",
+                "variable": "TITLE_CANCELED",
+                "function": "void onReceiveTitleCanceled(Component title);",
+                "url": "https://github.com/FabricMC/fabric/blob/26.2/fabric-message-api-v1/src/client/java/net/fabricmc/fabric/api/client/message/v1/ClientReceiveMessageEvents.java#L196",
+                "description": "An event triggered when receiving a title is canceled with ALLOW_TITLE. Receives the original title from the server",
+                "side": "client",
+                "deprecated": false
+            },
+            {
+                "file": "ClientReceiveMessageEvents.java",
+                "package": "net.fabricmc.fabric.api.client.message.v1",
+                "interface": "AllowSubtitle",
+                "variable": "ALLOW_SUBTITLE",
+                "function": "boolean allowReceiveSubtitle(Component subtitle);",
+                "url": "https://github.com/FabricMC/fabric/blob/26.2/fabric-message-api-v1/src/client/java/net/fabricmc/fabric/api/client/message/v1/ClientReceiveMessageEvents.java#L209",
+                "description": "An event triggered when the client receives a subtitle from the server, before the HUD is updated. Mods can use this to block the subtitle. All listeners are called. If any listener returns false, SUBTITLE_CANCELED is triggered instead of MODIFY_SUBTITLE and SUBTITLE",
+                "side": "client",
+                "deprecated": false
+            },
+            {
+                "file": "ClientReceiveMessageEvents.java",
+                "package": "net.fabricmc.fabric.api.client.message.v1",
+                "interface": "ModifySubtitle",
+                "variable": "MODIFY_SUBTITLE",
+                "function": "Component modifyReceivedSubtitle(Component subtitle);",
+                "url": "https://github.com/FabricMC/fabric/blob/26.2/fabric-message-api-v1/src/client/java/net/fabricmc/fabric/api/client/message/v1/ClientReceiveMessageEvents.java#L225",
+                "description": "An event triggered to modify a subtitle received from the server, before the HUD is updated. Is not called when the subtitle is blocked. Each listener receives the subtitle returned by the previous listener. Use SUBTITLE if not modifying the subtitle",
+                "side": "client",
+                "deprecated": false
+            },
+            {
+                "file": "ClientReceiveMessageEvents.java",
+                "package": "net.fabricmc.fabric.api.client.message.v1",
+                "interface": "Subtitle",
+                "variable": "SUBTITLE",
+                "function": "void onReceiveSubtitle(Component subtitle);",
+                "url": "https://github.com/FabricMC/fabric/blob/26.2/fabric-message-api-v1/src/client/java/net/fabricmc/fabric/api/client/message/v1/ClientReceiveMessageEvents.java#L239",
+                "description": "An event triggered when the client receives a subtitle from the server, before the HUD is updated. Receives the result of MODIFY_SUBTITLE and is not called when the subtitle is blocked. Mods can use this to listen to the subtitle",
+                "side": "client",
+                "deprecated": false
+            },
+            {
+                "file": "ClientReceiveMessageEvents.java",
+                "package": "net.fabricmc.fabric.api.client.message.v1",
+                "interface": "SubtitleCanceled",
+                "variable": "SUBTITLE_CANCELED",
+                "function": "void onReceiveSubtitleCanceled(Component subtitle);",
+                "url": "https://github.com/FabricMC/fabric/blob/26.2/fabric-message-api-v1/src/client/java/net/fabricmc/fabric/api/client/message/v1/ClientReceiveMessageEvents.java#L249",
+                "description": "An event triggered when receiving a subtitle is canceled with ALLOW_SUBTITLE. Receives the original subtitle from the server",
+                "side": "client",
+                "deprecated": false
+            },
+            {
+                "file": "ClientReceiveMessageEvents.java",
+                "package": "net.fabricmc.fabric.api.client.message.v1",
+                "interface": "ClearTitles",
+                "variable": "CLEAR_TITLES",
+                "function": "void onClearTitles(boolean resetTimes);",
+                "url": "https://github.com/FabricMC/fabric/blob/26.2/fabric-message-api-v1/src/client/java/net/fabricmc/fabric/api/client/message/v1/ClientReceiveMessageEvents.java#L259",
+                "description": "An event triggered when the server requests that titles and subtitles be cleared, before the HUD is updated. This is not triggered when a title expires or is cleared locally",
                 "side": "client",
                 "deprecated": false
             },
