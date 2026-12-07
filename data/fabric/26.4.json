@@ -1,8 +1,8 @@
 {
-    "lastupdated": "20261205050156",
-    "commit_date": "20261204155523",
+    "lastupdated": "20261207050105",
+    "commit_date": "20261206112452",
     "version": "26.4",
-    "last_commit": "[3a278143e7e078574b994352eace6a21509b0d3c] Make PackSourceTracker thread-safe (#5715)\n\n(cherry picked from commit 41ac47f0ebb03ece8075601eddaeab66668a5233)",
+    "last_commit": "[0224a210a1afbe637222a0df219619c3482f296c] Bump version",
     "data": {
         "fabric-api-base": [
             {
