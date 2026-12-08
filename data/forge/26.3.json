@@ -1,8 +1,8 @@
 {
-    "lastupdated": "20261119045516",
-    "commit_date": "20261118210913",
+    "lastupdated": "20261208085614",
+    "commit_date": "20261207194400",
     "version": "26.3",
-    "last_commit": "[6a06826b149192c72faca0bb68df35bc28238c18] Fixed RemoveSpawnsBiomeModifier not properly functioning due to working on a copy of the biome info (#10925)",
+    "last_commit": "[37d90dfbd5a8b0a81d3a1c7631b9a51b23dd5dc9] Fix placeholder syntax that discarded message arguments (#10916)",
     "data": {
         "net.minecraftforge.fml.config": [
             {
