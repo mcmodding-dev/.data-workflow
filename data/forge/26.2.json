@@ -1,8 +1,8 @@
 {
-    "lastupdated": "20261103042734",
-    "commit_date": "20261103012443",
+    "lastupdated": "20261209082517",
+    "commit_date": "20261208171742",
     "version": "26.2",
-    "last_commit": "[4360f916acbcaa1377c2baf15b5de8d41850374b] Fix missing forge config UI translation keys (#10911)",
+    "last_commit": "[fce15c5f8a0da90abfe997ec9dcec969b51845d0] Add upscaler for resources too small to be properly mipmapped (#10928)",
     "data": {
         "net.minecraftforge.fml.config": [
             {
