@@ -1,8 +1,8 @@
 {
-    "lastupdated": "20261209082529",
-    "commit_date": "20261208164212",
+    "lastupdated": "20261210115702",
+    "commit_date": "20261209212252",
     "version": "26.4.x",
-    "last_commit": "[762aac73d39f3a003a047133560db6e4ae1bf906] Port to `26.4` (#3748)\n\nCo-authored-by: XFactHD <11262040+XFactHD@users.noreply.github.com>\nCo-authored-by: Technici4n <13494793+Technici4n@users.noreply.github.com>\nCo-authored-by: Sara Freimer <sara@freimer.com>\nCo-authored-by: Matyrobbrt <matyrobbrt@gmail.com>",
+    "last_commit": "[7941736265075f1342e70f52a0dbd476b032b0dd] [26.4] Renamed `DeferredClientRegister` to `DependentDeferredRegister` make it more clear tweak various helpers (#3799)",
     "data": {
         "net.neoforged.neoforge.client.event": [
             {
