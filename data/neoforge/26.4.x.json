@@ -1,8 +1,8 @@
 {
-    "lastupdated": "20261210115702",
-    "commit_date": "20261209212252",
+    "lastupdated": "20261211124133",
+    "commit_date": "20261210233029",
     "version": "26.4.x",
-    "last_commit": "[7941736265075f1342e70f52a0dbd476b032b0dd] [26.4] Renamed `DeferredClientRegister` to `DependentDeferredRegister` make it more clear tweak various helpers (#3799)",
+    "last_commit": "[5301469fc3c6c68dfc74e33339084d9f6928183a] [26.4] Narrow entity return type in various server-only player events to ServerPlayer (#3808)",
     "data": {
         "net.neoforged.neoforge.client.event": [
             {
@@ -488,9 +488,9 @@
                 ]
             },
             {
-                "event": "CustomizeGuiOverlayEvent",
+                "event": "CustomizeHudOverlayEvent",
                 "package": "net.neoforged.neoforge.client.event",
-                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/client/java/net/neoforged/neoforge/client/event/CustomizeGuiOverlayEvent.java#L23",
+                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/client/java/net/neoforged/neoforge/client/event/CustomizeHudOverlayEvent.java#L23",
                 "cancellable": false,
                 "description": "Fired when an overlay is about to be rendered to the screen to allow the user to modify it",
                 "side": null,
@@ -512,9 +512,9 @@
                 ]
             },
             {
-                "event": "CustomizeGuiOverlayEvent.BossEventProgress",
+                "event": "CustomizeHudOverlayEvent.BossEventProgress",
                 "package": "net.neoforged.neoforge.client.event",
-                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/client/java/net/neoforged/neoforge/client/event/CustomizeGuiOverlayEvent.java#L48",
+                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/client/java/net/neoforged/neoforge/client/event/CustomizeHudOverlayEvent.java#L48",
                 "cancellable": true,
                 "description": "",
                 "side": null,
@@ -548,9 +548,9 @@
                 ]
             },
             {
-                "event": "CustomizeGuiOverlayEvent.Chat",
+                "event": "CustomizeHudOverlayEvent.Chat",
                 "package": "net.neoforged.neoforge.client.event",
-                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/client/java/net/neoforged/neoforge/client/event/CustomizeGuiOverlayEvent.java#L100",
+                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/client/java/net/neoforged/neoforge/client/event/CustomizeHudOverlayEvent.java#L100",
                 "cancellable": false,
                 "description": "Fired before the chat messages overlay is rendered to the screen. This event is not cancellable, and does not have a result. This event is fired on the main Forge event bus, only on the logical client",
                 "side": "client",
@@ -1514,18 +1514,18 @@
                 ]
             },
             {
-                "event": "RegisterGuiLayersEvent",
+                "event": "RegisterHudLayersEvent",
                 "package": "net.neoforged.neoforge.client.event",
-                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/client/java/net/neoforged/neoforge/client/event/RegisterGuiLayersEvent.java#L33",
+                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/client/java/net/neoforged/neoforge/client/event/RegisterHudLayersEvent.java#L31",
                 "cancellable": false,
-                "description": "Allows users to register custom layers for GUI rendering. See also RenderGuiLayerEvent to intercept rendering of registered layers. This event is not cancellable. This event is fired on the mod-specific event bus, only on the logical client",
-                "side": "client",
+                "description": "",
+                "side": null,
                 "deprecated": false,
                 "hasResult": false,
                 "fields": [
                     {
                         "name": "layers",
-                        "type": "List<GuiLayerManager.NamedLayer>",
+                        "type": "List<HudLayerManager.NamedLayer>",
                         "kind": "field",
                         "mutable": false
                     }
@@ -1774,94 +1774,6 @@
                 "hasResult": false
             },
             {
-                "event": "RenderGuiEvent",
-                "package": "net.neoforged.neoforge.client.event",
-                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/client/java/net/neoforged/neoforge/client/event/RenderGuiEvent.java#L22",
-                "cancellable": false,
-                "description": "Fired when the HUD is rendered to the screen. See the two subclasses for listening to the two possible phases",
-                "side": null,
-                "deprecated": false,
-                "hasResult": false,
-                "fields": [
-                    {
-                        "name": "guiGraphics",
-                        "type": "GuiGraphicsExtractor",
-                        "kind": "field",
-                        "mutable": false
-                    }
-                ]
-            },
-            {
-                "event": "RenderGuiEvent.Pre",
-                "package": "net.neoforged.neoforge.client.event",
-                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/client/java/net/neoforged/neoforge/client/event/RenderGuiEvent.java#L46",
-                "cancellable": true,
-                "description": "Fired before the HUD is rendered to the screen. This event is cancellable, and does not have a result. If this event is cancelled, then the overlay will not be rendered, and the corresponding Post event will not be fired. This event is fired on the main Forge event bus, only on the logical client",
-                "side": "client",
-                "deprecated": false,
-                "hasResult": false
-            },
-            {
-                "event": "RenderGuiEvent.Post",
-                "package": "net.neoforged.neoforge.client.event",
-                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/client/java/net/neoforged/neoforge/client/event/RenderGuiEvent.java#L61",
-                "cancellable": false,
-                "description": "Fired after the HUD is rendered to the screen, if the corresponding Pre is not cancelled. This event is not cancellable, and does not have a result. This event is fired on the main Forge event bus, only on the logical client",
-                "side": "client",
-                "deprecated": false,
-                "hasResult": false
-            },
-            {
-                "event": "RenderGuiLayerEvent",
-                "package": "net.neoforged.neoforge.client.event",
-                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/client/java/net/neoforged/neoforge/client/event/RenderGuiLayerEvent.java#L27",
-                "cancellable": false,
-                "description": "Fired when a GUI layer is rendered to the screen. See the two subclasses for listening to the two possible phases. A layer that is not normally active (for example because the player pressed F1) cannot be forced to render. In such cases, this event will however still fire",
-                "side": null,
-                "deprecated": false,
-                "hasResult": false,
-                "fields": [
-                    {
-                        "name": "guiGraphics",
-                        "type": "GuiGraphicsExtractor",
-                        "kind": "field",
-                        "mutable": false
-                    },
-                    {
-                        "name": "name",
-                        "type": "Identifier",
-                        "kind": "field",
-                        "mutable": false
-                    },
-                    {
-                        "name": "layer",
-                        "type": "GuiLayer",
-                        "kind": "field",
-                        "mutable": false
-                    }
-                ]
-            },
-            {
-                "event": "RenderGuiLayerEvent.Pre",
-                "package": "net.neoforged.neoforge.client.event",
-                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/client/java/net/neoforged/neoforge/client/event/RenderGuiLayerEvent.java#L63",
-                "cancellable": true,
-                "description": "Fired before a GUI layer is rendered to the screen. This event is cancellable, and does not have a result. If this event is cancelled, then the layer will not be rendered, and the corresponding Post event will not be fired. This event is fired on the main Forge event bus, only on the logical client",
-                "side": "client",
-                "deprecated": false,
-                "hasResult": false
-            },
-            {
-                "event": "RenderGuiLayerEvent.Post",
-                "package": "net.neoforged.neoforge.client.event",
-                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/client/java/net/neoforged/neoforge/client/event/RenderGuiLayerEvent.java#L78",
-                "cancellable": false,
-                "description": "Fired after a GUI layer is rendered to the screen, if the corresponding Pre is not cancelled. This event is not cancellable, and does not have a result. This event is fired on the main Forge event bus, only on the logical client",
-                "side": "client",
-                "deprecated": false,
-                "hasResult": false
-            },
-            {
                 "event": "RenderHandEvent",
                 "package": "net.neoforged.neoforge.client.event",
                 "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/client/java/net/neoforged/neoforge/client/event/RenderHandEvent.java#L30",
@@ -1926,6 +1838,94 @@
                         "mutable": false
                     }
                 ]
+            },
+            {
+                "event": "RenderHudEvent",
+                "package": "net.neoforged.neoforge.client.event",
+                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/client/java/net/neoforged/neoforge/client/event/RenderHudEvent.java#L20",
+                "cancellable": false,
+                "description": "",
+                "side": null,
+                "deprecated": false,
+                "hasResult": false,
+                "fields": [
+                    {
+                        "name": "guiGraphics",
+                        "type": "GuiGraphicsExtractor",
+                        "kind": "field",
+                        "mutable": false
+                    }
+                ]
+            },
+            {
+                "event": "RenderHudEvent.Pre",
+                "package": "net.neoforged.neoforge.client.event",
+                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/client/java/net/neoforged/neoforge/client/event/RenderHudEvent.java#L41",
+                "cancellable": true,
+                "description": "",
+                "side": null,
+                "deprecated": false,
+                "hasResult": false
+            },
+            {
+                "event": "RenderHudEvent.Post",
+                "package": "net.neoforged.neoforge.client.event",
+                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/client/java/net/neoforged/neoforge/client/event/RenderHudEvent.java#L54",
+                "cancellable": false,
+                "description": "",
+                "side": null,
+                "deprecated": false,
+                "hasResult": false
+            },
+            {
+                "event": "RenderHudLayerEvent",
+                "package": "net.neoforged.neoforge.client.event",
+                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/client/java/net/neoforged/neoforge/client/event/RenderHudLayerEvent.java#L25",
+                "cancellable": false,
+                "description": "",
+                "side": null,
+                "deprecated": false,
+                "hasResult": false,
+                "fields": [
+                    {
+                        "name": "guiGraphics",
+                        "type": "GuiGraphicsExtractor",
+                        "kind": "field",
+                        "mutable": false
+                    },
+                    {
+                        "name": "name",
+                        "type": "Identifier",
+                        "kind": "field",
+                        "mutable": false
+                    },
+                    {
+                        "name": "layer",
+                        "type": "HudLayer",
+                        "kind": "field",
+                        "mutable": false
+                    }
+                ]
+            },
+            {
+                "event": "RenderHudLayerEvent.Pre",
+                "package": "net.neoforged.neoforge.client.event",
+                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/client/java/net/neoforged/neoforge/client/event/RenderHudLayerEvent.java#L58",
+                "cancellable": true,
+                "description": "",
+                "side": null,
+                "deprecated": false,
+                "hasResult": false
+            },
+            {
+                "event": "RenderHudLayerEvent.Post",
+                "package": "net.neoforged.neoforge.client.event",
+                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/client/java/net/neoforged/neoforge/client/event/RenderHudLayerEvent.java#L71",
+                "cancellable": false,
+                "description": "",
+                "side": null,
+                "deprecated": false,
+                "hasResult": false
             },
             {
                 "event": "RenderItemInFrameEvent",
@@ -5941,7 +5941,7 @@
                     },
                     {
                         "name": "timer",
-                        "type": "Consumer<Integer>",
+                        "type": "IntConsumer",
                         "kind": "field",
                         "mutable": false
                     }
@@ -6277,20 +6277,12 @@
                 "description": "Base class of the events specific to LivingEntities",
                 "side": null,
                 "deprecated": false,
-                "hasResult": false,
-                "fields": [
-                    {
-                        "name": "livingEntity",
-                        "type": "LivingEntity",
-                        "kind": "field",
-                        "mutable": false
-                    }
-                ]
+                "hasResult": false
             },
             {
                 "event": "LivingEvent.LivingJumpEvent",
                 "package": "net.neoforged.neoforge.event.entity.living",
-                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/event/entity/living/LivingEvent.java#L49",
+                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/event/entity/living/LivingEvent.java#L46",
                 "cancellable": false,
                 "description": "LivingJumpEvent is fired when a LivingEntity jumps. This event is fired whenever a LivingEntity jumps in jumpFromGround(), jumpFromGround(), jumpFromGround(), executeRidersJump(), and executeRidersJump(). This event is fired via the onLivingJump(LivingEntity). getEntity contains the entity that caused this event to occur. This event is not cancellable, and is fired on the game event bus",
                 "side": null,
@@ -6300,7 +6292,7 @@
             {
                 "event": "LivingEvent.LivingVisibilityEvent",
                 "package": "net.neoforged.neoforge.event.entity.living",
-                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/event/entity/living/LivingEvent.java#L67",
+                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/event/entity/living/LivingEvent.java#L64",
                 "cancellable": false,
                 "description": "LivingVisibilityEvent is fired when an LivingEntity's visibility is queried. This event is fired whenever getVisibilityPercent() is called. This event is fired via the Entity, double). getEntity contains the entity that caused this event to occur. This event is not cancellable, and is fired on the game event bus",
                 "side": null,
@@ -6820,7 +6812,7 @@
             {
                 "event": "AdvancementEvent",
                 "package": "net.neoforged.neoforge.event.entity.player",
-                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/event/entity/player/AdvancementEvent.java#L20",
+                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/event/entity/player/AdvancementEvent.java#L21",
                 "cancellable": false,
                 "description": "Base class used for advancement-related events. Should not be used directly",
                 "side": null,
@@ -6838,7 +6830,7 @@
             {
                 "event": "AdvancementEvent.AdvancementEarnEvent",
                 "package": "net.neoforged.neoforge.event.entity.player",
-                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/event/entity/player/AdvancementEvent.java#L45",
+                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/event/entity/player/AdvancementEvent.java#L46",
                 "cancellable": false,
                 "description": "Fired when the player earns an advancement. An advancement is earned once its requirements are complete. Note that advancements may be hidden from the player or used in background mechanics, such as recipe advancements for unlocking recipes in the recipe book. This event is not cancellable, and does not have a result. This event is fired on the main Forge event bus, only on the logical server",
                 "side": "server",
@@ -6848,7 +6840,7 @@
             {
                 "event": "AdvancementEvent.AdvancementProgressEvent",
                 "package": "net.neoforged.neoforge.event.entity.player",
-                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/event/entity/player/AdvancementEvent.java#L63",
+                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/event/entity/player/AdvancementEvent.java#L69",
                 "cancellable": false,
                 "description": "Fired when the player's progress on an advancement criterion is granted or revoked. This event is not cancellable, and does not have a result. This event is fired on the main Forge event bus, only on the logical server",
                 "side": "server",
@@ -6950,12 +6942,6 @@
                     {
                         "name": "level",
                         "type": "Level",
-                        "kind": "field",
-                        "mutable": false
-                    },
-                    {
-                        "name": "hasAmmo",
-                        "type": "boolean",
                         "kind": "field",
                         "mutable": false
                     },
@@ -7541,20 +7527,12 @@
                 "description": "Base class of the events specific to Players",
                 "side": null,
                 "deprecated": false,
-                "hasResult": false,
-                "fields": [
-                    {
-                        "name": "player",
-                        "type": "Player",
-                        "kind": "field",
-                        "mutable": false
-                    }
-                ]
+                "hasResult": false
             },
             {
                 "event": "PlayerEvent.HarvestCheck",
                 "package": "net.neoforged.neoforge.event.entity.player",
-                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/event/entity/player/PlayerEvent.java#L81",
+                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/event/entity/player/PlayerEvent.java#L78",
                 "cancellable": false,
                 "description": "HarvestCheck is fired when a player attempts to harvest a block. This event is fired whenever a player attempts to harvest a block in hasCorrectToolForDrops(BlockState). This event is fired via the BlockState, BlockGetter, BlockPos). state contains the BlockState that is being checked for harvesting. success contains the boolean value for whether the Block will be successfully harvested. getEntity contains the player that caused this event to occur. This event is not cancellable, and is fired on the game event bus",
                 "side": null,
@@ -7590,7 +7568,7 @@
             {
                 "event": "PlayerEvent.BreakSpeed",
                 "package": "net.neoforged.neoforge.event.entity.player",
-                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/event/entity/player/PlayerEvent.java#L135",
+                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/event/entity/player/PlayerEvent.java#L132",
                 "cancellable": true,
                 "description": "BreakSpeed is fired when a player attempts to harvest a block. This event is fired whenever a player attempts to harvest a block in BlockPos). This event is fired via the BlockState, float, BlockPos). state contains the block being broken. originalSpeed contains the original speed at which the player broke the block. newSpeed contains the newSpeed at which the player will break the block. pos contains the coordinates at which this event is occurring. Optional value. getEntity contains the player that caused this event to occur. This event is ICancellableEvent. If it is canceled, the player is unable to break the block. This event is fired on the EVENT_BUS",
                 "side": null,
@@ -7626,7 +7604,7 @@
             {
                 "event": "PlayerEvent.NameFormat",
                 "package": "net.neoforged.neoforge.event.entity.player",
-                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/event/entity/player/PlayerEvent.java#L185",
+                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/event/entity/player/PlayerEvent.java#L182",
                 "cancellable": false,
                 "description": "NameFormat is fired when a player's display name is retrieved. This event is fired whenever a player's name is retrieved in getDisplayName() or refreshDisplayName(). This event is fired via the Component). username contains the username of the player. displayname contains the display name of the player. This event is not cancellable, and is fired on the game event bus",
                 "side": null,
@@ -7650,7 +7628,7 @@
             {
                 "event": "PlayerEvent.TabListNameFormat",
                 "package": "net.neoforged.neoforge.event.entity.player",
-                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/event/entity/player/PlayerEvent.java#L221",
+                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/event/entity/player/PlayerEvent.java#L218",
                 "cancellable": false,
                 "description": "TabListNameFormat is fired when a player's display name for the tablist is retrieved. This event is fired whenever a player's display name for the tablist is retrieved in getTabListDisplayName() or refreshTabListName(). This event is fired via the getPlayerTabListDisplayName(Player). getDisplayName() contains the display name of the player or null if the client should determine the display name itself. This event is not cancellable, and is fired on the game event bus",
                 "side": null,
@@ -7668,7 +7646,7 @@
             {
                 "event": "PlayerEvent.Clone",
                 "package": "net.neoforged.neoforge.event.entity.player",
-                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/event/entity/player/PlayerEvent.java#L246",
+                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/event/entity/player/PlayerEvent.java#L248",
                 "cancellable": false,
                 "description": "Fired when the player is cloned, typically caused by the impl sending a RESPAWN_PLAYER event. Either caused by death, or by traveling from the End to the overworld. This event is not cancellable, and is fired on the game event bus",
                 "side": null,
@@ -7677,7 +7655,7 @@
                 "fields": [
                     {
                         "name": "original",
-                        "type": "Player",
+                        "type": "ServerPlayer",
                         "kind": "field",
                         "mutable": false
                     },
@@ -7692,7 +7670,7 @@
             {
                 "event": "PlayerEvent.StartTracking",
                 "package": "net.neoforged.neoforge.event.entity.player",
-                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/event/entity/player/PlayerEvent.java#L278",
+                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/event/entity/player/PlayerEvent.java#L285",
                 "cancellable": false,
                 "description": "Fired when an Entity is started to be \"tracked\" by this player (the player receives updates about this entity, e.g. motion). This event is not cancellable, and is fired on the game event bus",
                 "side": null,
@@ -7710,7 +7688,7 @@
             {
                 "event": "PlayerEvent.StopTracking",
                 "package": "net.neoforged.neoforge.event.entity.player",
-                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/event/entity/player/PlayerEvent.java#L300",
+                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/event/entity/player/PlayerEvent.java#L312",
                 "cancellable": false,
                 "description": "Fired when an Entity is stopped to be \"tracked\" by this player (the player no longer receives updates about this entity, e.g. motion). This event is not cancellable, and is fired on the game event bus",
                 "side": null,
@@ -7728,7 +7706,7 @@
             {
                 "event": "PlayerEvent.LoadFromFile",
                 "package": "net.neoforged.neoforge.event.entity.player",
-                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/event/entity/player/PlayerEvent.java#L326",
+                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/event/entity/player/PlayerEvent.java#L343",
                 "cancellable": false,
                 "description": "The player is being loaded from the world save. Note: The player won't have been added to the world yet. Intended to allow mods to load an additional file from the players directory containing additional mod related player data. This event is not cancellable, and is fired on the game event bus",
                 "side": null,
@@ -7752,7 +7730,7 @@
             {
                 "event": "PlayerEvent.SaveToFile",
                 "package": "net.neoforged.neoforge.event.entity.player",
-                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/event/entity/player/PlayerEvent.java#L380",
+                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/event/entity/player/PlayerEvent.java#L402",
                 "cancellable": false,
                 "description": "The player is being saved to the world store. Note: The player may be in the process of logging out or otherwise departing from the world. Don't assume its association with the world. This allows mods to load an additional file from the players directory containing additional mod related player data. Use this event to save the additional mod related player data to the world. WARNING: Do not overwrite the player's .dat file here. You will corrupt the world state. This event is not cancellable, and is fired on the game event bus",
                 "side": null,
@@ -7776,7 +7754,7 @@
             {
                 "event": "PlayerEvent.ItemCraftedEvent",
                 "package": "net.neoforged.neoforge.event.entity.player",
-                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/event/entity/player/PlayerEvent.java#L417",
+                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/event/entity/player/PlayerEvent.java#L439",
                 "cancellable": false,
                 "description": "The UUID is the standard for player related file storage. It is broken out here for convenience for quick file generation",
                 "side": null,
@@ -7800,7 +7778,7 @@
             {
                 "event": "PlayerEvent.ItemSmeltedEvent",
                 "package": "net.neoforged.neoforge.event.entity.player",
-                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/event/entity/player/PlayerEvent.java#L444",
+                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/event/entity/player/PlayerEvent.java#L466",
                 "cancellable": false,
                 "description": "Fired when a player takes the resultant ItemStack from a furnace-like block. This event is fired via the ItemStack, int). This event is not cancellable, and is fired on the game event bus",
                 "side": null,
@@ -7824,7 +7802,7 @@
             {
                 "event": "PlayerEvent.ItemSmithedEvent",
                 "package": "net.neoforged.neoforge.event.entity.player",
-                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/event/entity/player/PlayerEvent.java#L469",
+                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/event/entity/player/PlayerEvent.java#L491",
                 "cancellable": false,
                 "description": "",
                 "side": null,
@@ -7848,9 +7826,9 @@
             {
                 "event": "PlayerEvent.PlayerLoggedInEvent",
                 "package": "net.neoforged.neoforge.event.entity.player",
-                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/event/entity/player/PlayerEvent.java#L498",
+                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/event/entity/player/PlayerEvent.java#L518",
                 "cancellable": false,
-                "description": "Fired when the player is placed into the server via ServerPlayer, CommonListenerCookie) This event is not cancellable, and is fired on the game event bus",
+                "description": "",
                 "side": null,
                 "deprecated": false,
                 "hasResult": false
@@ -7858,9 +7836,9 @@
             {
                 "event": "PlayerEvent.PlayerLoggedOutEvent",
                 "package": "net.neoforged.neoforge.event.entity.player",
-                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/event/entity/player/PlayerEvent.java#L510",
+                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/event/entity/player/PlayerEvent.java#L534",
                 "cancellable": false,
-                "description": "Fired when the player is removed from the server via remove(ServerPlayer) This event is not cancellable, and is fired on the game event bus",
+                "description": "",
                 "side": null,
                 "deprecated": false,
                 "hasResult": false
@@ -7868,9 +7846,9 @@
             {
                 "event": "PlayerEvent.PlayerRespawnEvent",
                 "package": "net.neoforged.neoforge.event.entity.player",
-                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/event/entity/player/PlayerEvent.java#L523",
+                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/event/entity/player/PlayerEvent.java#L553",
                 "cancellable": false,
-                "description": "Fired when the player is respawned via boolean) after creating and initializing the new ServerPlayer. This event is not cancellable, and is fired on the game event bus",
+                "description": "Fired when the player is respawned via boolean, Entity.RemovalReason) after creating and initializing the new ServerPlayer. This event is not cancellable, and is fired on the game event bus",
                 "side": null,
                 "deprecated": false,
                 "hasResult": false,
@@ -7886,7 +7864,7 @@
             {
                 "event": "PlayerEvent.PlayerChangedDimensionEvent",
                 "package": "net.neoforged.neoforge.event.entity.player",
-                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/event/entity/player/PlayerEvent.java#L547",
+                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/event/entity/player/PlayerEvent.java#L582",
                 "cancellable": false,
                 "description": "Fired when the player is teleported to a new dimension via teleport(TeleportTransition) This event is not cancellable, and is fired on the game event bus",
                 "side": null,
@@ -7910,7 +7888,7 @@
             {
                 "event": "PlayerEvent.PlayerChangeGameModeEvent",
                 "package": "net.neoforged.neoforge.event.entity.player",
-                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/event/entity/player/PlayerEvent.java#L573",
+                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/event/entity/player/PlayerEvent.java#L613",
                 "cancellable": true,
                 "description": "Fired when the game type of a server player is changed to a different value than what it was previously. Eg Creative to Survival, not Survival to Survival. If the event is cancelled the game mode of the player is not changed and the value of newGameMode is ignored. This event is fired on the EVENT_BUS",
                 "side": null,
@@ -8188,7 +8166,7 @@
             {
                 "event": "PlayerSetSpawnEvent",
                 "package": "net.neoforged.neoforge.event.entity.player",
-                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/event/entity/player/PlayerSetSpawnEvent.java#L20",
+                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/event/entity/player/PlayerSetSpawnEvent.java#L19",
                 "cancellable": true,
                 "description": "This event is fired when a player's spawn point is set or reset. The event can be canceled, which will prevent the spawn point from being changed",
                 "side": null,

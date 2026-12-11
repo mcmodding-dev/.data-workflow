@@ -1,8 +1,8 @@
 {
-    "lastupdated": "20261210115645",
-    "commit_date": "20261210014820",
+    "lastupdated": "20261211124123",
+    "commit_date": "20261211010639",
     "version": "26.4",
-    "last_commit": "[a9234460583e90c527fe082db73327600ddcef28] 26.4 Update",
+    "last_commit": "[e241eac7bb8af35e5b7a6e4745707a4309d95c6c] Fix particles not spawning and fireworks crashing the client (#10933)",
     "data": {
         "net.minecraftforge.fml.config": [
             {
