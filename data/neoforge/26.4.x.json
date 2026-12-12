@@ -1,8 +1,8 @@
 {
-    "lastupdated": "20261211124133",
-    "commit_date": "20261210233029",
+    "lastupdated": "20261212125158",
+    "commit_date": "20261211205259",
     "version": "26.4.x",
-    "last_commit": "[5301469fc3c6c68dfc74e33339084d9f6928183a] [26.4] Narrow entity return type in various server-only player events to ServerPlayer (#3808)",
+    "last_commit": "[94335d0a6dd4abec810cd3c6ade0c0e9acd39873] Added 26.4 tag entries to c tags (#3829)",
     "data": {
         "net.neoforged.neoforge.client.event": [
             {
@@ -3650,8 +3650,8 @@
                         "mutable": false
                     },
                     {
-                        "name": "defaultPackGenerator",
-                        "type": "PackGenerator",
+                        "name": "mainPack",
+                        "type": "PackGatherer.WithRegistries",
                         "kind": "field",
                         "mutable": false
                     },
@@ -3672,7 +3672,7 @@
             {
                 "event": "GatherDataEvent.Server",
                 "package": "net.neoforged.neoforge.data.event",
-                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/data/event/GatherDataEvent.java#L100",
+                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/data/event/GatherDataEvent.java#L143",
                 "cancellable": false,
                 "description": "",
                 "side": "server",
@@ -3682,7 +3682,7 @@
             {
                 "event": "GatherDataEvent.Client",
                 "package": "net.neoforged.neoforge.data.event",
-                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/data/event/GatherDataEvent.java#L107",
+                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/data/event/GatherDataEvent.java#L150",
                 "cancellable": false,
                 "description": "",
                 "side": "client",
@@ -3692,7 +3692,7 @@
             {
                 "event": "GatherDataRegistryEntriesEvent",
                 "package": "net.neoforged.neoforge.data.event",
-                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/data/event/GatherDataRegistryEntriesEvent.java#L43",
+                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/data/event/GatherDataRegistryEntriesEvent.java#L44",
                 "cancellable": false,
                 "description": "",
                 "side": null,

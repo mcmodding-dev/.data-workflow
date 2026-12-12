@@ -1,8 +1,8 @@
 {
-    "lastupdated": "20261211124123",
-    "commit_date": "20261211010639",
+    "lastupdated": "20261212125147",
+    "commit_date": "20261211190132",
     "version": "26.4",
-    "last_commit": "[e241eac7bb8af35e5b7a6e4745707a4309d95c6c] Fix particles not spawning and fireworks crashing the client (#10933)",
+    "last_commit": "[addb79c9bd9a00d885f5f14d89ec5b715e36fece] Fix incorrect variable name in Gui.setScreen, which caused Screen.removed() and ScreenEvent.Closing to never fire. Fixes #10934",
     "data": {
         "net.minecraftforge.fml.config": [
             {
