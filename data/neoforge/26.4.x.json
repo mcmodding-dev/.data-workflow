@@ -1,8 +1,8 @@
 {
-    "lastupdated": "20261212125158",
-    "commit_date": "20261211205259",
+    "lastupdated": "20261213104113",
+    "commit_date": "20261212211544",
     "version": "26.4.x",
-    "last_commit": "[94335d0a6dd4abec810cd3c6ade0c0e9acd39873] Added 26.4 tag entries to c tags (#3829)",
+    "last_commit": "[2833c1f3de3470aa1c658c4a464b90314c9ad7bd] [26.4] Implement better support for entity/component based fluids (#3828)",
     "data": {
         "net.neoforged.neoforge.client.event": [
             {
