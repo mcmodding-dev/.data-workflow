@@ -1,8 +1,8 @@
 {
-    "lastupdated": "20261205050153",
-    "commit_date": "20261204151729",
+    "lastupdated": "20261214112503",
+    "commit_date": "20261213115136",
     "version": "26.2",
-    "last_commit": "[3b7d80de0d62160ae9f28cfeb7292b29d71df504] Dont fail the build due to Gradle deprecations",
+    "last_commit": "[35afc5b8cc1fa7321738163d7c42a2d602165740] Bump version",
     "data": {
         "fabric-advancement-api-v1": [
             {

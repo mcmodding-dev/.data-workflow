@@ -1,8 +1,8 @@
 {
-    "lastupdated": "20261213104113",
-    "commit_date": "20261212211544",
+    "lastupdated": "20261214112544",
+    "commit_date": "20261213200029",
     "version": "26.4.x",
-    "last_commit": "[2833c1f3de3470aa1c658c4a464b90314c9ad7bd] [26.4] Implement better support for entity/component based fluids (#3828)",
+    "last_commit": "[e4cf8ae849483a74e9fca97af466dda8ea23cbfe] Make OverlayRecipeButton static to simplify usage of the API (#3840)",
     "data": {
         "net.neoforged.neoforge.client.event": [
             {
@@ -3962,6 +3962,12 @@
                 "hasResult": false,
                 "fields": [
                     {
+                        "name": "executionContext",
+                        "type": "CommandSourceStack",
+                        "kind": "field",
+                        "mutable": false
+                    },
+                    {
                         "name": "parse",
                         "type": "ParseBox.Result",
                         "kind": "field",
@@ -6478,9 +6484,9 @@
             {
                 "event": "LivingShieldBlockEvent",
                 "package": "net.neoforged.neoforge.event.entity.living",
-                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/event/entity/living/LivingShieldBlockEvent.java#L25",
+                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/event/entity/living/LivingShieldBlockEvent.java#L26",
                 "cancellable": false,
-                "description": "LivingShieldBlockEvent is fired when an entity is hurt and vanilla checks if the entity is attempting to block with a shield. Cancelling this event will have the same impact as if the shield was not eligible to block. The damage blocked cannot be set lower than zero or greater than the original value. Note: This event fires whether the player is actively using a shield or not. Vanilla shield blocking logic is captured and passed into the event via getOriginalBlock(). If this is true, The shield item stack \"should\" be available from getUseItem() at least for players",
+                "description": "",
                 "side": null,
                 "deprecated": false,
                 "hasResult": false,
@@ -6492,14 +6498,14 @@
                         "mutable": false
                     },
                     {
-                        "name": "dmgBlocked",
-                        "type": "float",
+                        "name": "originalDmgBlocked",
+                        "type": "Optional<Float>",
                         "kind": "field",
-                        "mutable": true
+                        "mutable": false
                     },
                     {
-                        "name": "originalDmgBlocked",
-                        "type": "float",
+                        "name": "originalBlocked",
+                        "type": "boolean",
                         "kind": "field",
                         "mutable": false
                     },
@@ -6510,14 +6516,14 @@
                         "mutable": true
                     },
                     {
-                        "name": "originalBlocked",
-                        "type": "boolean",
-                        "kind": "field",
-                        "mutable": false
-                    },
-                    {
                         "name": "newBlocked",
                         "type": "boolean",
+                        "kind": "field",
+                        "mutable": true
+                    },
+                    {
+                        "name": "dmgBlocked",
+                        "type": "Float",
                         "kind": "field",
                         "mutable": true
                     }
