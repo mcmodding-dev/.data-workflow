@@ -1,8 +1,8 @@
 {
-    "lastupdated": "20261212125147",
-    "commit_date": "20261211190132",
+    "lastupdated": "20261215172855",
+    "commit_date": "20261214182305",
     "version": "26.4",
-    "last_commit": "[addb79c9bd9a00d885f5f14d89ec5b715e36fece] Fix incorrect variable name in Gui.setScreen, which caused Screen.removed() and ScreenEvent.Closing to never fire. Fixes #10934",
+    "last_commit": "[ec8e94a37f3155f1a0e959e1848ec124b08fc968] Fix connecting to vanilla servers",
     "data": {
         "net.minecraftforge.fml.config": [
             {

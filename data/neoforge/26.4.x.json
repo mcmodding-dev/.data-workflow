@@ -1,8 +1,8 @@
 {
-    "lastupdated": "20261214112544",
-    "commit_date": "20261213200029",
+    "lastupdated": "20261215172906",
+    "commit_date": "20261215155238",
     "version": "26.4.x",
-    "last_commit": "[e4cf8ae849483a74e9fca97af466dda8ea23cbfe] Make OverlayRecipeButton static to simplify usage of the API (#3840)",
+    "last_commit": "[ae37633eb528394061702fca9dc207ed98f83b70] [26.4] Actually generate the default subpack gatherer (#3851)",
     "data": {
         "net.neoforged.neoforge.client.event": [
             {

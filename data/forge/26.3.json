@@ -1,8 +1,8 @@
 {
-    "lastupdated": "20261208085614",
-    "commit_date": "20261207194400",
+    "lastupdated": "20261215172854",
+    "commit_date": "20261214182823",
     "version": "26.3",
-    "last_commit": "[37d90dfbd5a8b0a81d3a1c7631b9a51b23dd5dc9] Fix placeholder syntax that discarded message arguments (#10916)",
+    "last_commit": "[5922a73dca22dd08a0fc6c8f80037f9a3c547c2b] Fix connecting to vanilla servers",
     "data": {
         "net.minecraftforge.fml.config": [
             {

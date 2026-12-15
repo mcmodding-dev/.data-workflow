@@ -1,8 +1,8 @@
 {
-    "lastupdated": "20261213104102",
-    "commit_date": "20261212235150",
+    "lastupdated": "20261215172852",
+    "commit_date": "20261214183521",
     "version": "26.2",
-    "last_commit": "[6248fe2c66a2855ba909cd0932546ca39b551219] Do not register the Client ForgeConfig on the dedicated server. Fixes #10935",
+    "last_commit": "[d82e27c86edf0296269d3af2d995363cde1a34b3] Fix loading default configs when connecting to vanilla servers",
     "data": {
         "net.minecraftforge.fml.config": [
             {

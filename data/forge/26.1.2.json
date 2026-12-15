@@ -1,8 +1,8 @@
 {
-    "lastupdated": "20261103042733",
-    "commit_date": "20261103013009",
+    "lastupdated": "20261215172851",
+    "commit_date": "20261214184341",
     "version": "26.1.2",
-    "last_commit": "[4e25d8106c32bc15589c2149ca864f4607d5b47c] Fix missing forge config UI translation keys (#10912)",
+    "last_commit": "[650e54f8107f6f846eb1b5dd2367e28f8b14ffaf] Fix loading default configs when connecting to vanilla servers",
     "data": {
         "net.minecraftforge.fml.config": [
             {
