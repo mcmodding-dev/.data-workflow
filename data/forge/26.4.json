@@ -1,8 +1,8 @@
 {
-    "lastupdated": "20261215172855",
-    "commit_date": "20261214182305",
+    "lastupdated": "20261216103118",
+    "commit_date": "20261216035731",
     "version": "26.4",
-    "last_commit": "[ec8e94a37f3155f1a0e959e1848ec124b08fc968] Fix connecting to vanilla servers",
+    "last_commit": "[17b5651f4a904a998a4f477ea6dfeb49472253cb] Remove things marked deprecated for removal, and fix our validation not checking sub-projects\nRemoved ModLoadingContext.get(), which has been passed to your mod constructor for a while\nMinecraftForge.registerConfigScreen has moved to ConfigScreenFactory.register, and now takes a ModLoadingContext argument\nAnyone who creates a ModLoadingContext needs to pass the ModContainer to it in the constructor now.",
     "data": {
         "net.minecraftforge.fml.config": [
             {
@@ -416,24 +416,6 @@
                     {
                         "name": "builder",
                         "type": "ImmutableMap.Builder<Type, Function<EntityModelSet, SkullModelBase>>",
-                        "kind": "field",
-                        "mutable": false
-                    }
-                ]
-            },
-            {
-                "event": "GatherAtlasMetadataSectionsEvent",
-                "package": "net.minecraftforge.client.event",
-                "url": "https://github.com/MinecraftForge/MinecraftForge/blob/26.4/src/main/java/net/minecraftforge/client/event/GatherAtlasMetadataSectionsEvent.java#L22",
-                "cancellable": false,
-                "description": "Fired when an Atlas is being loaded. This allows you to add custom metadata sections that will be loaded from the sprite's .mcmeta file\nDeprecated: This event is scheduled for removal in 26.4 due to a lack of adoption by mods, in order to ease porting.",
-                "side": null,
-                "deprecated": true,
-                "hasResult": false,
-                "fields": [
-                    {
-                        "name": "types",
-                        "type": "Set<MetadataSectionType<?>>",
                         "kind": "field",
                         "mutable": false
                     }
@@ -3104,27 +3086,9 @@
                 "hasResult": false
             },
             {
-                "event": "EntityTeleportEvent.EntityRandom",
-                "package": "net.minecraftforge.event.entity",
-                "url": "https://github.com/MinecraftForge/MinecraftForge/blob/26.4/src/main/java/net/minecraftforge/event/entity/EntityTeleportEvent.java#L102",
-                "cancellable": true,
-                "description": "EntityTeleportEvent.EntityRandom is fired before an Entity randomly teleports. This event is cancelable. If the event is cancelled, the entity will not be teleported. This event is only fired on the SERVER side\nDeprecated: This event is scheduled for removal in 26.4 due to a lack of adoption by mods, in order to ease porting.",
-                "side": "server",
-                "deprecated": true,
-                "hasResult": false,
-                "fields": [
-                    {
-                        "name": "entityLiving",
-                        "type": "LivingEntity",
-                        "kind": "field",
-                        "mutable": false
-                    }
-                ]
-            },
-            {
                 "event": "EntityTeleportEvent.EnderPearl",
                 "package": "net.minecraftforge.event.entity",
-                "url": "https://github.com/MinecraftForge/MinecraftForge/blob/26.4/src/main/java/net/minecraftforge/event/entity/EntityTeleportEvent.java#L124",
+                "url": "https://github.com/MinecraftForge/MinecraftForge/blob/26.4/src/main/java/net/minecraftforge/event/entity/EntityTeleportEvent.java#L97",
                 "cancellable": true,
                 "description": "EntityTeleportEvent.EnderPearl is fired before an Entity is teleported from an EnderPearlEntity. This event is cancellable. If the event is cancelled, the entity will not be teleported. This event is only fired on the SERVER side",
                 "side": "server",
@@ -3160,7 +3124,7 @@
             {
                 "event": "EntityTeleportEvent.ChorusFruit",
                 "package": "net.minecraftforge.event.entity",
-                "url": "https://github.com/MinecraftForge/MinecraftForge/blob/26.4/src/main/java/net/minecraftforge/event/entity/EntityTeleportEvent.java#L170",
+                "url": "https://github.com/MinecraftForge/MinecraftForge/blob/26.4/src/main/java/net/minecraftforge/event/entity/EntityTeleportEvent.java#L143",
                 "cancellable": true,
                 "description": "EntityTeleportEvent.ChorusFruit is fired before a LivingEntity is teleported due to consuming Chorus Fruit. This event is cancellable. If the event is cancelled, the entity will not be teleported. This event is only fired on the SERVER side",
                 "side": "server",
@@ -3876,60 +3840,6 @@
                 ]
             },
             {
-                "event": "LivingMakeBrainEvent",
-                "package": "net.minecraftforge.event.entity.living",
-                "url": "https://github.com/MinecraftForge/MinecraftForge/blob/26.4/src/main/java/net/minecraftforge/event/entity/living/LivingMakeBrainEvent.java#L33",
-                "cancellable": false,
-                "description": "LivingMakeBrainEvent is fired whenever a new Brain instance is created using makeBrain(Dynamic). To access the internal BrainBuilder, call getTypedBrainBuilder(LivingEntity) using the downcasted LivingEntity obtained from getEntity(). The BrainBuilder will initially contain all the state found in the original Brain instance. After this event is posted, a fresh Brain instance will be created using the encapsulated state found in the BrainBuilder and replace the previously created Brain instance for the entity. This event is fired via the Brain, Dynamic)\nDeprecated: This event is scheduled for removal in 26.4 due to a lack of adoption by mods, in order to ease porting.",
-                "side": null,
-                "deprecated": true,
-                "hasResult": false,
-                "fields": [
-                    {
-                        "name": "entity",
-                        "type": "LivingEntity",
-                        "kind": "field",
-                        "mutable": false
-                    },
-                    {
-                        "name": "brainBuilder",
-                        "type": "BrainBuilder<?>",
-                        "kind": "field",
-                        "mutable": false
-                    }
-                ]
-            },
-            {
-                "event": "LivingPackSizeEvent",
-                "package": "net.minecraftforge.event.entity.living",
-                "url": "https://github.com/MinecraftForge/MinecraftForge/blob/26.4/src/main/java/net/minecraftforge/event/entity/living/LivingPackSizeEvent.java#L20",
-                "cancellable": false,
-                "description": "",
-                "side": null,
-                "deprecated": true,
-                "hasResult": false,
-                "fields": [
-                    {
-                        "name": "entity",
-                        "type": "Mob",
-                        "kind": "field",
-                        "mutable": false
-                    },
-                    {
-                        "name": "maxPackSize",
-                        "type": "int",
-                        "kind": "field",
-                        "mutable": true
-                    },
-                    {
-                        "name": "result",
-                        "type": "Result",
-                        "kind": "field",
-                        "mutable": true
-                    }
-                ]
-            },
-            {
                 "event": "LivingSwapItemsEvent",
                 "package": "net.minecraftforge.event.entity.living",
                 "url": "https://github.com/MinecraftForge/MinecraftForge/blob/26.4/src/main/java/net/minecraftforge/event/entity/living/LivingSwapItemsEvent.java#L16",
@@ -4292,84 +4202,6 @@
                         "type": "ItemStack",
                         "kind": "field",
                         "mutable": false
-                    }
-                ]
-            },
-            {
-                "event": "ZombieEvent",
-                "package": "net.minecraftforge.event.entity.living",
-                "url": "https://github.com/MinecraftForge/MinecraftForge/blob/26.4/src/main/java/net/minecraftforge/event/entity/living/ZombieEvent.java#L23",
-                "cancellable": false,
-                "description": "ZombieEvent is fired whenever a zombie is spawned for aid. If a method utilizes this event as its parameter, the method will receive every child event of this class",
-                "side": null,
-                "deprecated": false,
-                "hasResult": false,
-                "fields": [
-                    {
-                        "name": "zombie",
-                        "type": "Zombie",
-                        "kind": "field",
-                        "mutable": false
-                    }
-                ]
-            },
-            {
-                "event": "ZombieEvent.SummonAidEvent",
-                "package": "net.minecraftforge.event.entity.living",
-                "url": "https://github.com/MinecraftForge/MinecraftForge/blob/26.4/src/main/java/net/minecraftforge/event/entity/living/ZombieEvent.java#L63",
-                "cancellable": false,
-                "description": "SummonAidEvent is fired when a Zombie Entity is summoned. This event is fired whenever a Zombie Entity is summoned in float). This event is fired via the Level, int, int, int, LivingEntity, double). getCustomSummonedAid() remains null, but can be populated with a custom EntityZombie which will be spawned. getLevel() contains the world that this summoning is occurring in. getX() contains the x-coordinate at which this summoning event is occurring. getY() contains the y-coordinate at which this summoning event is occurring. getZ() contains the z-coordinate at which this summoning event is occurring. getAttacker() contains the living Entity that attacked and caused this event to fire. getSummonChance() contains the likelihood that a Zombie would successfully be summoned. This event has a result: ALLOW Zombie is summoned. DENY Zombie is not summoned\nDeprecated: This event is scheduled for removal in 26.4 due to a lack of adoption by mods, in order to ease porting.",
-                "side": null,
-                "deprecated": true,
-                "hasResult": false,
-                "fields": [
-                    {
-                        "name": "customSummonedAid",
-                        "type": "Zombie",
-                        "kind": "field",
-                        "mutable": true
-                    },
-                    {
-                        "name": "level",
-                        "type": "Level",
-                        "kind": "field",
-                        "mutable": false
-                    },
-                    {
-                        "name": "x",
-                        "type": "int",
-                        "kind": "field",
-                        "mutable": false
-                    },
-                    {
-                        "name": "y",
-                        "type": "int",
-                        "kind": "field",
-                        "mutable": false
-                    },
-                    {
-                        "name": "z",
-                        "type": "int",
-                        "kind": "field",
-                        "mutable": false
-                    },
-                    {
-                        "name": "attacker",
-                        "type": "LivingEntity",
-                        "kind": "field",
-                        "mutable": false
-                    },
-                    {
-                        "name": "summonChance",
-                        "type": "double",
-                        "kind": "field",
-                        "mutable": false
-                    },
-                    {
-                        "name": "result",
-                        "type": "Result",
-                        "kind": "field",
-                        "mutable": true
                     }
                 ]
             }
@@ -5680,48 +5512,6 @@
         ],
         "net.minecraftforge.event.level": [
             {
-                "event": "AlterGroundEvent",
-                "package": "net.minecraftforge.event.level",
-                "url": "https://github.com/MinecraftForge/MinecraftForge/blob/26.4/src/main/java/net/minecraftforge/event/level/AlterGroundEvent.java#L31",
-                "cancellable": false,
-                "description": "This event is fired when BlockPos) attempts to alter a ground block when generating a feature. An example of this would be large spruce trees converting grass blocks into podzol. This event is not cancellable. This event is fired only on the logical server\nDeprecated: This event is scheduled for removal in 26.4 due to a lack of adoption by mods, in order to ease porting.",
-                "side": "server",
-                "deprecated": true,
-                "hasResult": false,
-                "fields": [
-                    {
-                        "name": "level",
-                        "type": "LevelSimulatedReader",
-                        "kind": "field",
-                        "mutable": false
-                    },
-                    {
-                        "name": "random",
-                        "type": "RandomSource",
-                        "kind": "field",
-                        "mutable": false
-                    },
-                    {
-                        "name": "pos",
-                        "type": "BlockPos",
-                        "kind": "field",
-                        "mutable": false
-                    },
-                    {
-                        "name": "originalAltered",
-                        "type": "BlockState",
-                        "kind": "field",
-                        "mutable": false
-                    },
-                    {
-                        "name": "newAltered",
-                        "type": "BlockState",
-                        "kind": "field",
-                        "mutable": true
-                    }
-                ]
-            },
-            {
                 "event": "BreakEvent",
                 "package": "net.minecraftforge.event.level",
                 "url": "https://github.com/MinecraftForge/MinecraftForge/blob/26.4/src/main/java/net/minecraftforge/event/level/BlockEvent.java#L53",
@@ -5838,48 +5628,6 @@
                         "type": "BlockState",
                         "kind": "record",
                         "mutable": false
-                    }
-                ]
-            },
-            {
-                "event": "BlockFeatureGrowEvent",
-                "package": "net.minecraftforge.event.level",
-                "url": "https://github.com/MinecraftForge/MinecraftForge/blob/26.4/src/main/java/net/minecraftforge/event/level/BlockFeatureGrowEvent.java#L36",
-                "cancellable": false,
-                "description": "This event is fired whenever a sapling, fungus, mushroom or azalea grows into a tree. This event is not cancellable but does have a result. ALLOW and DEFAULT will allow the sapling to grow using the features set on the event. DENY will prevent the sapling from growing. This event is fired only on the logical server\nDeprecated: This event is scheduled for removal in 26.4 due to a lack of adoption by mods, in order to ease porting.",
-                "side": "server",
-                "deprecated": true,
-                "hasResult": false,
-                "fields": [
-                    {
-                        "name": "level",
-                        "type": "LevelAccessor",
-                        "kind": "field",
-                        "mutable": false
-                    },
-                    {
-                        "name": "randomSource",
-                        "type": "RandomSource",
-                        "kind": "field",
-                        "mutable": false
-                    },
-                    {
-                        "name": "pos",
-                        "type": "BlockPos",
-                        "kind": "field",
-                        "mutable": false
-                    },
-                    {
-                        "name": "feature",
-                        "type": "Holder<Feature>",
-                        "kind": "field",
-                        "mutable": true
-                    },
-                    {
-                        "name": "result",
-                        "type": "Result",
-                        "kind": "field",
-                        "mutable": true
                     }
                 ]
             },
