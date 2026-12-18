@@ -1,8 +1,8 @@
 {
-    "lastupdated": "20261215172906",
-    "commit_date": "20261215155238",
+    "lastupdated": "20261218030347",
+    "commit_date": "20261217221241",
     "version": "26.4.x",
-    "last_commit": "[ae37633eb528394061702fca9dc207ed98f83b70] [26.4] Actually generate the default subpack gatherer (#3851)",
+    "last_commit": "[2f7124d661cb437530ab39193d3b74149ff10ea7] Update to 26.4.1 (#3855)",
     "data": {
         "net.neoforged.neoforge.client.event": [
             {

@@ -1,8 +1,8 @@
 {
-    "lastupdated": "20261217034909",
-    "commit_date": "20261216193422",
+    "lastupdated": "20261218030307",
+    "commit_date": "20261217161441",
     "version": "26.4.1",
-    "last_commit": "[04659ec2ea7587746b3d6a0739d2bd992df0b2b2] 26.4.1-rc-4",
+    "last_commit": "[a2111a3a07954fb04527f0a1955914b4116e6182] 26.4.1",
     "data": {
         "fabric-api-base": [
             {

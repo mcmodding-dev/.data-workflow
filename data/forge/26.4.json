@@ -1,8 +1,8 @@
 {
-    "lastupdated": "20261216103118",
-    "commit_date": "20261216035731",
+    "lastupdated": "20261218030334",
+    "commit_date": "20261217211918",
     "version": "26.4",
-    "last_commit": "[17b5651f4a904a998a4f477ea6dfeb49472253cb] Remove things marked deprecated for removal, and fix our validation not checking sub-projects\nRemoved ModLoadingContext.get(), which has been passed to your mod constructor for a while\nMinecraftForge.registerConfigScreen has moved to ConfigScreenFactory.register, and now takes a ModLoadingContext argument\nAnyone who creates a ModLoadingContext needs to pass the ModContainer to it in the constructor now.",
+    "last_commit": "[24a5e2c8e3d5e8d9d72700c3bacb224ea51e4bb6] Add Sanity checks to ClientDebugInfo",
     "data": {
         "net.minecraftforge.fml.config": [
             {
