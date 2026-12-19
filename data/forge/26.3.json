@@ -1,8 +1,8 @@
 {
-    "lastupdated": "20261215172854",
-    "commit_date": "20261214182823",
+    "lastupdated": "20261219025936",
+    "commit_date": "20261218203217",
     "version": "26.3",
-    "last_commit": "[5922a73dca22dd08a0fc6c8f80037f9a3c547c2b] Fix connecting to vanilla servers",
+    "last_commit": "[567eb040410053be3c49eea774af4b323b1e5bcb] Add note about loading errors to crash report",
     "data": {
         "net.minecraftforge.fml.config": [
             {

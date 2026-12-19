@@ -1,8 +1,8 @@
 {
-    "lastupdated": "20261109033042",
-    "commit_date": "20261108173933",
+    "lastupdated": "20261219025921",
+    "commit_date": "20261218205928",
     "version": "1.20.1",
-    "last_commit": "[c974df523e776da36f436433e8623307d433f381] Update MDK to use FG7 (#10923)",
+    "last_commit": "[b6929aab98d0aa87d0b8b268859d224a1e375ab5] Update Actions workflow to have a max queue [skip ci]",
     "data": {
         "net.minecraftforge.fml.config": [
             {

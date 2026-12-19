@@ -1,8 +1,8 @@
 {
-    "lastupdated": "20261218030334",
-    "commit_date": "20261217211918",
+    "lastupdated": "20261219025938",
+    "commit_date": "20261218203219",
     "version": "26.4",
-    "last_commit": "[24a5e2c8e3d5e8d9d72700c3bacb224ea51e4bb6] Add Sanity checks to ClientDebugInfo",
+    "last_commit": "[9bdb05a3ccdf1a2c849013fe3dac646d47083f37] Add note about loading errors to crash report",
     "data": {
         "net.minecraftforge.fml.config": [
             {

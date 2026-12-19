@@ -1,8 +1,8 @@
 {
-    "lastupdated": "20261218030347",
-    "commit_date": "20261217221241",
+    "lastupdated": "20261219025950",
+    "commit_date": "20261218155341",
     "version": "26.4.x",
-    "last_commit": "[2f7124d661cb437530ab39193d3b74149ff10ea7] Update to 26.4.1 (#3855)",
+    "last_commit": "[0ae6a43e141c238f505e1f0189c806605e4476f9] Allow subclasses of Screen to override nextFocusPath (#3856)",
     "data": {
         "net.neoforged.neoforge.client.event": [
             {

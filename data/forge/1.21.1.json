@@ -1,8 +1,8 @@
 {
-    "lastupdated": "20261103042725",
-    "commit_date": "20261103020001",
+    "lastupdated": "20261219025925",
+    "commit_date": "20261218205933",
     "version": "1.21.1",
-    "last_commit": "[beb5ccc3781cccb417686c879f2cc3186adbfde4] Fix missing forge config UI translation keys (#10914)",
+    "last_commit": "[f8addef91f8dffd4f5b5f06b0bc9d2db8b0f5335] Update Actions workflow to have a max queue [skip ci]",
     "data": {
         "net.minecraftforge.fml.config": [
             {

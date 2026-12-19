@@ -1,8 +1,8 @@
 {
-    "lastupdated": "20261218030335",
-    "commit_date": "20261217223249",
+    "lastupdated": "20261219025939",
+    "commit_date": "20261218203220",
     "version": "26.4.1",
-    "last_commit": "[6b69cb8b50b36e196fcf33131feb72a732347bf3] 26.4.1 Update",
+    "last_commit": "[74c39808fa4a47ece82429641e0072067b5f425a] Add note about loading errors to crash report",
     "data": {
         "net.minecraftforge.fml.config": [
             {

@@ -1,8 +1,8 @@
 {
-    "lastupdated": "20261215172851",
-    "commit_date": "20261214184341",
+    "lastupdated": "20261219025933",
+    "commit_date": "20261218203214",
     "version": "26.1.2",
-    "last_commit": "[650e54f8107f6f846eb1b5dd2367e28f8b14ffaf] Fix loading default configs when connecting to vanilla servers",
+    "last_commit": "[5f7dddfb9586951dfd0eb99a94dc03cd51d6bc82] Add note about loading errors to crash report",
     "data": {
         "net.minecraftforge.fml.config": [
             {
