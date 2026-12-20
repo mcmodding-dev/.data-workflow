@@ -1,8 +1,8 @@
 {
-    "lastupdated": "20261219025921",
-    "commit_date": "20261218205928",
+    "lastupdated": "20261220024410",
+    "commit_date": "20261219041859",
     "version": "1.20.1",
-    "last_commit": "[b6929aab98d0aa87d0b8b268859d224a1e375ab5] Update Actions workflow to have a max queue [skip ci]",
+    "last_commit": "[ff5a8866aed6d9b9844f6d31eb9763445f9bf1ac] Prevent FakePlayers from being able to mount entities causing them to not be saved when the server reloads. Closes #10937",
     "data": {
         "net.minecraftforge.fml.config": [
             {
