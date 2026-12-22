@@ -1,8 +1,8 @@
 {
-    "lastupdated": "20261221030004",
-    "commit_date": "20261220182615",
+    "lastupdated": "20261222044550",
+    "commit_date": "20261221231644",
     "version": "26.4.x",
-    "last_commit": "[b3a7868ff02f86b73ef9d6b87635eb43a547d710] Overhaul permission api and extend command requirements (#3818)",
+    "last_commit": "[827c61cfc12318b2618280233699b9c28a8983be] [26.4] Update FML to fix ELS buffer leaks (#3814)",
     "data": {
         "net.neoforged.neoforge.client.event": [
             {
