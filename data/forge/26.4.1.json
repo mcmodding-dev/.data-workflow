@@ -1,8 +1,8 @@
 {
-    "lastupdated": "20261219025939",
-    "commit_date": "20261218203220",
+    "lastupdated": "20261224040014",
+    "commit_date": "20261224015613",
     "version": "26.4.1",
-    "last_commit": "[74c39808fa4a47ece82429641e0072067b5f425a] Add note about loading errors to crash report",
+    "last_commit": "[f60e88e9b0db668d975cb0e1e7606cc617327674] Add per-subproject versioning and skip-if-published publishing",
     "data": {
         "net.minecraftforge.fml.config": [
             {
