@@ -1,8 +1,8 @@
 {
-    "lastupdated": "20261126055050",
-    "commit_date": "20261126022752",
+    "lastupdated": "20261227031720",
+    "commit_date": "20261226231039",
     "version": "1.21.1",
-    "last_commit": "[2ffbdab6d4ef41bce895fbeb14cca0795af239f0] Fix empty mod list when scrolled while searching (#3770)",
+    "last_commit": "[84ffa1eea7d5dad037a4d0ca9f477273412d0db5] Update dependency FancyModLoader to v4.0.46 (#3885)\n\nCo-authored-by: neoforged-renovate[bot] <174042230+neoforged-renovate[bot]@users.noreply.github.com>",
     "data": {
         "net.neoforged.neoforge.capabilities": [
             {

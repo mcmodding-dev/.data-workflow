@@ -1,8 +1,8 @@
 {
-    "lastupdated": "20261222044550",
-    "commit_date": "20261221231644",
+    "lastupdated": "20261227031727",
+    "commit_date": "20261226171549",
     "version": "26.4.x",
-    "last_commit": "[827c61cfc12318b2618280233699b9c28a8983be] [26.4] Update FML to fix ELS buffer leaks (#3814)",
+    "last_commit": "[025fa8fb1ce8e1c89f0eb0175d4406e1da8a271d] [26.4] Normalise baked normals after transforming them (#3877)",
     "data": {
         "net.neoforged.neoforge.client.event": [
             {
