@@ -1,8 +1,8 @@
 {
-    "lastupdated": "20261219025925",
-    "commit_date": "20261218205933",
+    "lastupdated": "20261230040116",
+    "commit_date": "20261229222642",
     "version": "1.21.1",
-    "last_commit": "[f8addef91f8dffd4f5b5f06b0bc9d2db8b0f5335] Update Actions workflow to have a max queue [skip ci]",
+    "last_commit": "[120f16da8eef47396bcee953e473eff5294641a4] Fix OBJ models failing to bake with an index out of bounds",
     "data": {
         "net.minecraftforge.fml.config": [
             {

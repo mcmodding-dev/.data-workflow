@@ -1,8 +1,8 @@
 {
-    "lastupdated": "20261219025936",
-    "commit_date": "20261218203217",
+    "lastupdated": "20261230040127",
+    "commit_date": "20261229222653",
     "version": "26.3",
-    "last_commit": "[567eb040410053be3c49eea774af4b323b1e5bcb] Add note about loading errors to crash report",
+    "last_commit": "[4dffe40a0763d3332e141be7a32f8d730f213f53] Fix OBJ models failing to bake with an index out of bounds",
     "data": {
         "net.minecraftforge.fml.config": [
             {

@@ -1,8 +1,8 @@
 {
-    "lastupdated": "20261224040014",
-    "commit_date": "20261224015613",
+    "lastupdated": "20261230040129",
+    "commit_date": "20261229225512",
     "version": "26.4.1",
-    "last_commit": "[f60e88e9b0db668d975cb0e1e7606cc617327674] Add per-subproject versioning and skip-if-published publishing",
+    "last_commit": "[a1787188bae7a347dabb3cf08c80837c94b9d34c] Remove some workflows that used old tech",
     "data": {
         "net.minecraftforge.fml.config": [
             {
