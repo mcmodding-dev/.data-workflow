@@ -1,8 +1,8 @@
 {
-    "lastupdated": "20261227031727",
-    "commit_date": "20261226171549",
+    "lastupdated": "20270101043048",
+    "commit_date": "20261231150900",
     "version": "26.4.x",
-    "last_commit": "[025fa8fb1ce8e1c89f0eb0175d4406e1da8a271d] [26.4] Normalise baked normals after transforming them (#3877)",
+    "last_commit": "[7728e321903684438561c24c7a390ead83cf2337] Bump FML to pick up the LWJGL strictness fix (#3907)",
     "data": {
         "net.neoforged.neoforge.client.event": [
             {
@@ -5820,7 +5820,7 @@
             {
                 "event": "GetEquipmentDropChanceEvent",
                 "package": "net.neoforged.neoforge.event.entity.living",
-                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/event/entity/living/GetEquipmentDropChanceEvent.java#L29",
+                "url": "https://github.com/neoforged/NeoForge/blob/26.4.x/src/main/java/net/neoforged/neoforge/event/entity/living/GetEquipmentDropChanceEvent.java#L25",
                 "cancellable": false,
                 "description": "",
                 "side": null,
@@ -5841,7 +5841,7 @@
                     },
                     {
                         "name": "chance",
-                        "type": "MutableFloat",
+                        "type": "float",
                         "kind": "field",
                         "mutable": true
                     },
@@ -5856,6 +5856,18 @@
                         "type": "EquipmentSlot",
                         "kind": "field",
                         "mutable": false
+                    },
+                    {
+                        "name": "canDrop",
+                        "type": "boolean",
+                        "kind": "field",
+                        "mutable": true
+                    },
+                    {
+                        "name": "preserved",
+                        "type": "boolean",
+                        "kind": "field",
+                        "mutable": true
                     }
                 ]
             },
