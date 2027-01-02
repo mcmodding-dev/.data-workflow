@@ -1,8 +1,8 @@
 {
-    "lastupdated": "20261202190111",
-    "commit_date": "20261202030647",
+    "lastupdated": "20270102035829",
+    "commit_date": "20270101152718",
     "version": "26.3.x",
-    "last_commit": "[4dfee609dfebecf1200c29d5ef34674714955fb4] Re-add *_DIG abilities (#3746)",
+    "last_commit": "[99322382a1691d5a85c4f5e2afa88ca35ce90a3a] Backport to 26.3.x: Fix ConditionContext#getTag() preferring context registries over pending tag contents (#3830)\n\nCo-authored-by: XFactHD <11262040+XFactHD@users.noreply.github.com>",
     "data": {
         "net.neoforged.neoforge.client.event": [
             {

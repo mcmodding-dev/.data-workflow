@@ -1,8 +1,8 @@
 {
-    "lastupdated": "20261117053636",
-    "commit_date": "20261117032628",
+    "lastupdated": "20270102035828",
+    "commit_date": "20270101132253",
     "version": "26.2.x",
-    "last_commit": "[b6c967adb1ed258f36639204cdea70800d198c0f] New Crowdin updates (#3650)",
+    "last_commit": "[397aa794db59ede1cbbfab396667d540c6a91246] Backport to 26.2.x: Relax client library checks to accept version changes (#3911)\n\nCo-authored-by: marchermans <5585406+marchermans@users.noreply.github.com>",
     "data": {
         "net.neoforged.neoforge.client.event": [
             {

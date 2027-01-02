@@ -1,8 +1,8 @@
 {
-    "lastupdated": "20270101043048",
-    "commit_date": "20261231150900",
+    "lastupdated": "20270102035831",
+    "commit_date": "20270102014709",
     "version": "26.4.x",
-    "last_commit": "[7728e321903684438561c24c7a390ead83cf2337] Bump FML to pick up the LWJGL strictness fix (#3907)",
+    "last_commit": "[5509648a475e73eaa8ea4f13d301f1dc949533e8] Cleanup Neo's StreamCodec implementations and add helper (Stream)Codecs to FluidStacks and Resources (#3891)",
     "data": {
         "net.neoforged.neoforge.client.event": [
             {
